@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b18">
+  <title>SPARTA ARCADE</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">SPARTA <span>ARCADE</span></a>
+    <span class="status"><i></i> BROWSER GAMING</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">ENTER THE ARENA</p>
+      <h1>PLAY. <span>FIGHT.</span> REPEAT.</h1>
+      <p class="intro">Your browser gaming room. Choose a game and start playing.</p>
+    </section>
+
+    <section class="library">
+      <div class="section-heading">
+        <div><p class="eyebrow">GAME LIBRARY</p><h2>Featured game</h2></div>
+        <span class="platform">PSP</span>
+      </div>
+      <article class="game-card">
+        <div class="cover">
+          <div class="cover-mark">SPARTA</div>
+          <div class="cover-title">GHOST<br>OF SPARTA</div>
+          <div class="cover-foot">PLAYSTATION PORTABLE</div>
+        </div>
+        <div class="game-info">
+          <div>
+            <h3>God of War: Ghost of Sparta</h3>
+            <p>PSP · Browser emulator · Touch controls supported by emulator</p>
+          </div>
+          <button id="playButton" type="button">▶ &nbsp; PLAY NOW</button>
+          <p class="notice">Game files are loaded from your configured private storage. Large games may use substantial mobile data and memory.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="playerSection" class="player-section" hidden>
+      <div class="player-heading">
+        <div><p class="eyebrow">NOW PLAYING</p><h2>Ghost of Sparta</h2></div>
+        <button id="closeButton" class="secondary" type="button">Close player</button>
+      </div>
+      <p id="statusText" class="status-text" aria-live="polite">Preparing game…</p>
+      <div id="game" class="game-frame"></div>
+    </section>
+  </main>
+
+  <footer>SPARTA ARCADE <span>·</span> Built for the browser</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
